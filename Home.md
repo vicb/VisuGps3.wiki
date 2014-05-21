@@ -1,3 +1,4 @@
+```
 To make VisuGps work:
 1) Download project from github: https://github.com/vicb/VisuGps3
 2) Download plovr from https://code.google.com/p/plovr/downloads/detail?name=plovr-81ed862.jar&can=2&q= and place it in VisuGps3 root folder
@@ -27,3 +28,4 @@ The options are:
 
 NOTE:
 - Remember! Anytime you change config you have to build visugps.js again (point 10)
+```
